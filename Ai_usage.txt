@@ -1,0 +1,63 @@
+============================================================
+           AI USAGE DECLARATION
+============================================================
+
+Name: MD. Raisul Islam Mahi
+Student ID: 22301051
+Assignment: CSE 489 Lab Exam - Smart Geo-Tagged Landmarks
+Date: 04 December 2026
+
+------------------------------------------------------------
+1. AI TOOLS USED (check all that apply)
+------------------------------------------------------------
+[ ] None
+[ ] ChatGPT
+[ ] GitHub Copilot
+[ ] Google Gemini
+[X] Claude
+[ ] Cursor
+[ ] Other: ________________
+
+------------------------------------------------------------
+2. PURPOSE OF AI USE (check all that apply)
+------------------------------------------------------------
+[X] Learning/understanding concepts
+[X] Debugging my code
+[X] Generating code snippets
+[X] Writing text content
+[ ] Design/styling ideas
+[ ] Image generation
+[ ] Other: ________________
+
+------------------------------------------------------------
+3. DESCRIPTION OF AI USE
+------------------------------------------------------------
+Briefly describe what you used AI for and how:
+
+Claude helps me to debug and fix the Retrofit API layer, the Room database, the WorkManager worker.
+Diagnosed runtime problems from the screens and errors such as OpenStreetMap "403 Access blocked" tile error and a SocketTimeoutException to the server. 
+Asked Claude to explain how a request moves between the files step by step, so I could understand and explain the code.
+
+------------------------------------------------------------
+4. AI-ASSISTED SECTIONS
+------------------------------------------------------------
+List specific files/sections where AI helped significantly:
+
+File: Api.kt                Section: Retrofit calls, key interceptor
+File: App.kt                Section: Repo class and app startup
+File: MainViewModel.kt      Section: messages, errors
+File: MainActivity.kt       Section: tabs, error dialog
+File: Helpers.kt            Section: GPS helper
+File: README.txt            Section: whole file (draft, then edited by me)
+
+------------------------------------------------------------
+5. DECLARATION
+------------------------------------------------------------
+I declare that:
+- This disclosure is complete and accurate
+- I understand all code in my submission
+- I can explain and modify my work if asked
+- I take full responsibility for my submission
+
+Signature: Raisul
+Date: 04.12.2026
